@@ -1,0 +1,6 @@
+{
+  "name": "East Delhi Sports Club",
+  "description": "East Delhi Sports Club (EDSC) is a community-driven sports club organizing friendly matches, tournaments, and fitness sessions across premium sports complexes in East Delhi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
